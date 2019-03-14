@@ -13,5 +13,5 @@ This will include the following steps:
 ## Step 1. Go to the HMPDACC Portal <a name="go-to-the-hmpdaccc-portal"></a>
 Please go to [HMPDACC Portal](http://portal.hmpdacc.org), the data portal that provides a summary of the data as well as faceted and advanced search tools to identify data of interest. Here is what the site should look like.
 
-[[site_figures/HMPDACC-Portal-Documentation.wiki/hmpdacc-main-landing-page.png]]
+[[HMPDACC-Portal-Documentation.wiki/site_figures/hmpdacc-main-landing-page.png]]
 
