@@ -11,7 +11,7 @@ This will include the following steps:
 5. Use the [IGS portal client](#igs-portal-client) to download the files using the data manifest file
 
 ## Step 1. Go to the HMPDACC Portal <a name="go-to-the-hmpdaccc-portal"></a>
-Please go to [HMPDACC Portal](http://portal.hmpdacc.org), the data portal that provides a summary of the data as well as faceted and advanced search tools to identify data of interest. Here is what the site should look like.
+Please go to [HMPDACC Portal](http://portal.hmpdacc.org), the data portal provides a summary of the data as well as faceted and advanced search tools to identify data of interest. Here is what the site should look like.
 
 [[site_figures/hmpdacc_data_portal/hmpdacc-main-landing-page.png]]
 
